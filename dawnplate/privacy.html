@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dawnplate - Privacy Policy</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <nav class="nav">
+        <div class="nav-content">
+            <a href="../index.html">Apps</a>
+            <div>
+                <a href="support.html">Dawnplate</a>
+                <a href="privacy.html">Privacy</a>
+                <a href="terms.html">Terms</a>
+                <a href="../support.html">Support</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>Dawnplate Privacy Policy</h1>
+        <p class="meta">Effective 21 December 2026</p>
+
+        <p>Dawnplate is a 16:8 intermittent fasting timer and calorie log for iPhone and iPad, made by accelease (Jerry Huang). It has no account system, no ads, no analytics, no third-party SDKs and no tracking. Almost everything stays on your device. The one exception is the optional photo estimate feature, described below.</p>
+
+        <h2>Data stored on your device</h2>
+        <p>Your fasting schedule, the optional details you enter about yourself (sex, age, height, weight, activity level and target), your meals and your check-ins are stored only on your device. We cannot see them.</p>
+        <p>"Delete all my data" in the Me tab erases them. Deleting the app erases them too.</p>
+
+        <h2>Apple Health (optional)</h2>
+        <p>If you choose to connect Apple Health, Dawnplate reads active energy, height and weight. Access is read-only. The data is used on your device to estimate your daily energy use. It never leaves your device, and Dawnplate never writes to Health.</p>
+
+        <h2>Photo estimates (optional)</h2>
+        <p>Photo estimates are optional, and the app asks for your consent before your first photo. If you use the feature:</p>
+        <p><strong>What is sent.</strong> The photo is downscaled and sent over HTTPS to our relay server in the United States, which forwards it to OpenAI's API to produce the estimate. Along with the photo, the app sends a random install identifier and the app language. The identifier is generated on your device, is not tied to your name or Apple Account, is reset by "Delete all my data", and is used only to enforce daily limits.</p>
+        <p><strong>What our server keeps.</strong> Our server does not store the photo; it holds it in memory for the duration of the request. It keeps in memory a one-way hash of the photo together with the returned estimate for the most recent requests (at most 500, cleared whenever the server restarts), so that a retried upload is not counted twice. It also keeps a count of today's estimates per install identifier, which is cleared each day.</p>
+        <p><strong>What OpenAI does.</strong> OpenAI states that API inputs are not used to train its models and may be retained for up to 30 days for abuse monitoring. See <a href="https://openai.com/policies/privacy-policy">OpenAI's privacy policy</a>.</p>
+        <p><strong>Server logs.</strong> Like any web server, ours logs IP address, time and request metadata for security and abuse prevention. These logs are not used to identify people.</p>
+        <p>Please avoid photographing people or documents. If you would rather not send photos at all, you can log every meal by hand.</p>
+
+        <h2>Camera and notifications</h2>
+        <p>The camera is used only when you take a meal photo. Reminders are scheduled locally on your device.</p>
+
+        <h2>Purchases</h2>
+        <p>Dawnplate Plus subscriptions are processed by Apple through the App Store. We receive no payment details.</p>
+
+        <h2>Children</h2>
+        <p>Dawnplate is intended for adults aged 18 and over. It is not directed to children under 13.</p>
+
+        <h2>Changes</h2>
+        <p>If this policy changes, the new version will be posted at this address with a new effective date.</p>
+
+        <h2>Contact</h2>
+        <p>Questions or deletion requests: <a href="mailto:accelease.dev@gmail.com">accelease.dev@gmail.com</a>. Please note that we hold no account data about you to delete; the data described above lives on your device, where you can erase it with "Delete all my data".</p>
+    </div>
+
+    <footer class="footer">
+        <p>© 2026 Jerry. All rights reserved.</p>
+        <div>
+            <a href="support.html">Dawnplate Support</a> |
+            <a href="privacy.html">Privacy Policy</a> |
+            <a href="terms.html">Terms of Use</a>
+        </div>
+    </footer>
+</body>
+</html>
