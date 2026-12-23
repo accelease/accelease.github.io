@@ -26,7 +26,7 @@
         <p>Dawnplate is a 16:8 intermittent fasting timer and calorie log for iPhone and iPad, made by accelease (Jerry Huang). It has no account system, no ads, no analytics, no third-party SDKs and no tracking. Almost everything stays on your device. The one exception is the optional photo estimate feature, described below.</p>
 
         <h2>Data stored on your device</h2>
-        <p>Your fasting schedule, the optional details you enter about yourself (sex, age, height, weight, activity level and target), your meals and your check-ins are stored only on your device. We cannot see them.</p>
+        <p>Your fasting schedule, the optional details you enter about yourself (sex, age, height, weight, activity level and target), your meals and your check-ins are stored only on your device. We cannot see them. If you back up your device, your schedule, meals and check-ins are part of that backup; your body details are left out of it.</p>
         <p>"Delete all my data" in the Me tab erases them. Deleting the app erases them too.</p>
 
         <h2>Apple Health (optional)</h2>
@@ -36,9 +36,9 @@
         <p>Photo estimates are optional, and the app asks for your consent before your first photo. If you use the feature:</p>
         <p><strong>What is sent.</strong> The photo is downscaled and sent over HTTPS to our relay server in the United States, which forwards it to OpenAI's API to produce the estimate. Along with the photo, the app sends a random install identifier, your language and whether portions should be in cups and ounces or in grams. The identifier is generated on your device, is not tied to your name or Apple Account, is reset by "Delete all my data", and is used only to enforce daily limits.</p>
         <p><strong>Proof that the request is genuine.</strong> The app also sends an App Attest signature, an Apple mechanism that shows the request comes from an unmodified copy of Dawnplate on a real Apple device. It contains no personal information. If you subscribe to Dawnplate Plus, the app sends Apple's signed record of your subscription so our server can confirm it is active. The server checks it during the request and keeps only its expiry date, in memory.</p>
-        <p><strong>What our server keeps.</strong> Our server does not store the photo; it holds it in memory for the duration of the request. It keeps in memory a one-way hash of the photo together with the returned estimate for the most recent requests (at most 500, cleared whenever the server restarts), so that a retried upload is not counted twice. It also keeps a count of today's estimates per install identifier, which is cleared each day.</p>
-        <p><strong>What OpenAI does.</strong> OpenAI states that API inputs are not used to train its models and may be retained for up to 30 days for abuse monitoring. See <a href="https://openai.com/policies/privacy-policy">OpenAI's privacy policy</a>.</p>
-        <p><strong>Server logs.</strong> Like any web server, ours logs IP address, time and request metadata for security and abuse prevention. These logs are not used to identify people.</p>
+        <p><strong>What our server keeps.</strong> Our server does not store the photo; it holds it in memory for the duration of the request. It keeps in memory a one-way hash of the photo together with the returned estimate for the most recent requests (at most 500, cleared whenever the server restarts), so that a retried upload is not counted twice. On disk it stores, per random install identifier, today's number of estimates (cleared each day) and how many free estimates have been used (kept so that the free limit works). For App Attest it stores a key identifier, its public key, a counter and the registration date. None of this contains your name, your Apple Account or health data. Write to us to have it deleted.</p>
+        <p><strong>What OpenAI does.</strong> OpenAI states that API inputs are not used to train its models and may be retained for up to 30 days for abuse monitoring. We ask OpenAI not to store the request for later use. OpenAI handles the photo as our data processor under its <a href="https://openai.com/policies/data-processing-addendum/">data processing addendum</a>, which requires it to protect the data and to use it to provide the service to us, so your photo has the same or equal protection as described in this policy. We share it with no one else. See also <a href="https://openai.com/policies/privacy-policy">OpenAI's privacy policy</a>.</p>
+        <p><strong>Server logs.</strong> Like any web server, ours logs IP address, time and the address requested, for security and abuse prevention. The identifiers sent with a photo are left out of these logs. Access logs are deleted after 30 days at the latest and are not used to identify people.</p>
         <p><strong>Changing your mind.</strong> You can withdraw your consent at any time: open the Me tab and tap Stop photo estimates. No more photos are sent unless you agree again. Meals you already saved stay in your log.</p>
         <p>Please avoid photographing people or documents. If you would rather not send photos at all, you can log every meal by hand.</p>
 
@@ -55,7 +55,7 @@
         <p>If this policy changes, the new version will be posted at this address with a new effective date.</p>
 
         <h2>Contact</h2>
-        <p>Questions or deletion requests: <a href="mailto:accelease.dev@gmail.com">accelease.dev@gmail.com</a>. Please note that we hold no account data about you to delete; the data described above lives on your device, where you can erase it with "Delete all my data".</p>
+        <p>Questions or deletion requests: <a href="mailto:accelease.dev@gmail.com">accelease.dev@gmail.com</a>. Your schedule, meals and body details live only on your device, where you can erase them with "Delete all my data". There is no account. If you used photo estimates and want the counters on our server deleted, write to us.</p>
     </div>
 
     <footer class="footer">
