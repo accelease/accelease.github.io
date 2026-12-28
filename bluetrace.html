@@ -3,69 +3,98 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Support</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px;
-        }
-        h1 {
-            color: #2c3e50;
-        }
-        .section {
-            margin-bottom: 30px;
-        }
-        .question {
-            font-weight: bold;
-            color: #3498db;
-        }
-        footer {
-            margin-top: 40px;
-            padding-top: 20px;
-            border-top: 1px solid #eee;
-            text-align: center;
-            font-size: 0.9em;
-        }
-        footer a {
-            color: #3498db;
-            text-decoration: none;
-            margin: 0 10px;
-        }
-        footer a:hover {
-            text-decoration: underline;
-        }
-    </style>
+    <title>BlueTrace Pro - Support</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Support</h1>
-    
-    <div class="section">
+    <nav class="nav">
+        <div class="nav-content">
+            <a href="index.html">Apps</a>
+            <div>
+                <a href="bluetrace.html">BlueTrace Pro</a>
+                <a href="dawnplate.html">Dawnplate</a>
+                <a href="insect.html">Insect Identifier</a>
+                <a href="popless.html">Popless</a>
+                <a href="ruins_of_tiles.html">Ruins of Tiles</a>
+                <a href="slowmat.html">Slowmat</a>
+                <a href="zenroll.html">Zenroll</a>
+                <a href="support.html">Support</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div style="display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap;">
+            <img src="bluetrace-icon.png" alt="BlueTrace Pro" style="width: 96px; height: 96px; border-radius: 22%;">
+            <div>
+                <h1 style="margin: 0;">BlueTrace Pro</h1>
+                <p style="margin: 0.25rem 0 0;">See roughly how far away your Bluetooth earbuds, watch and other devices are, and work with Bluetooth LE devices: scan, connect, read and write. For iPhone, iPad and Mac.</p>
+                <p style="margin: 0.25rem 0 0;"><a href="https://apps.apple.com/app/id6736453021">BlueTrace Pro on the App Store</a></p>
+            </div>
+        </div>
+
         <h2>Frequently Asked Questions</h2>
-        <p class="question">Q: I'm having trouble with in-app purchases. What should I do?</p>
-        <p>A: If you're experiencing issues with in-app purchases, please ensure your device is connected to the internet and try again. If the problem persists, contact our support team.</p>
-    </div>
-    
-    <div class="section">
+        <div class="app-card">
+            <h3>Why does the distance jump around?</h3>
+            <p>It is an estimate from signal strength. Walls, bags and people change it. Walk slowly and watch whether it goes up or down rather than the exact number.</p>
+        </div>
+        <div class="app-card">
+            <h3>Why can't the app find my earbuds?</h3>
+            <p>The device has to be switched on and in Bluetooth range. Earbuds in a closed case usually send nothing, so they can't be found until the case is opened.</p>
+        </div>
+        <div class="app-card">
+            <h3>Do I have to share my location?</h3>
+            <p>No. Location is used to remember where a saved device was last heard and, on iPhone and iPad, to look for your devices as you move. The distance works without it.</p>
+        </div>
+        <div class="app-card">
+            <h3>I bought Pro, but it is still locked. What should I do?</h3>
+            <p>Check that you are signed in to the App Store with the Apple Account you bought it with and that you are online. Then open Settings in the app and choose “Restore purchases”. If that doesn't help, write to us.</p>
+        </div>
+        <div class="app-card">
+            <h3>How do I cancel a subscription?</h3>
+            <p>On iPhone or iPad, open Settings, tap your name, then Subscriptions. On a Mac, open the App Store and go to your account settings. Apple handles all payments and refunds.</p>
+        </div>
+
+        <h2>Planned for version 3.0</h2>
+        <div class="app-card">
+            <p><strong>Version 3.0 is not available yet.</strong> This is what we plan to change:</p>
+            <ul>
+                <li>“Out of range” and the time a device was last seen, instead of an old distance.</li>
+                <li>The list of nearby Bluetooth LE devices in the Scanner without Pro. Filters, export and connecting stay part of Pro.</li>
+                <li>Notification permission is asked only when you turn on alerts.</li>
+                <li>All Shortcuts actions will need Pro. Today only the scan actions do.</li>
+                <li>On the Mac, with Pro: Virtual Devices, which let your Mac act as a Bluetooth LE device, and AI Access, which lets your own AI tool use Bluetooth through the app. AI Access is off until you turn it on.</li>
+            </ul>
+        </div>
+
+        <h2>Privacy</h2>
+        <div class="app-card">
+            <p>No account, no ads and no server of ours. What the app records stays on your device unless you share or export it. Details are in the <a href="bluetrace/privacy.html">Privacy Policy</a>.</p>
+        </div>
+
         <h2>Contact Us</h2>
-        <p>If you need further assistance, please don't hesitate to reach out to us:</p>
-        <p>Email: accelease.dev@gmail.com</p>
-        <p>We aim to respond to all inquiries within 24-48 hours.</p>
-    </div>
-    
-    <div class="section">
+        <div class="app-card">
+            <p>Email: <a href="mailto:accelease.dev@gmail.com">accelease.dev@gmail.com</a></p>
+            <p>Please tell us your device, its system version and the version of BlueTrace Pro.</p>
+        </div>
+
         <h2>App Information</h2>
-        <p>Current Version: 1.4</p>
-        <p>Last Updated: November 2024</p>
+        <div class="app-card">
+            <p>Current Version: 2.3</p>
+            <p>Page updated: December 2026</p>
+            <p>Languages: English, German, Japanese, Korean, Simplified Chinese, Traditional Chinese</p>
+            <p><a href="bluetrace/privacy.html">Privacy Policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a></p>
+        </div>
     </div>
 
-    <footer>
-        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank">Terms of Use</a>
-        <a href="https://www.privacypolicies.com/live/bc7d0863-51c8-43a5-99f1-3546991f70d1" target="_blank">Privacy Policy</a>
-        <p>© 2024 Jerry. All rights reserved.</p>
+    <footer class="footer">
+        <p>AirPods and Apple Watch are trademarks of Apple Inc. BlueTrace Pro is an independent app and is not affiliated with or endorsed by Apple.</p>
+        <p>© 2026 Jerry Huang. All rights reserved.</p>
+        <div>
+            <a href="bluetrace.html">BlueTrace Pro Support</a> |
+            <a href="bluetrace/privacy.html">Privacy Policy</a> |
+            <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a>
+        </div>
     </footer>
 </body>
 </html>
