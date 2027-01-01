@@ -25,7 +25,18 @@ body {
 .nav a {
     color: #333;
     text-decoration: none;
-    padding: 0.5rem 1rem;
+    padding: 0.5rem 0.625rem;
+}
+
+.nav .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+}
+
+.brand img {
+    border-radius: 22%;
 }
 
 /* 主要內容 */
